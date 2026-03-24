@@ -12,7 +12,7 @@ public class MainApp {
     public static void main(String[] args) {
 
         CashPayment cash = new CashPayment();
-        MobileWalletPayment wallet1 = new MobileWalletPayment("GCash", 5000);
+        MobileWalletPayment wallet1 = new MobileWalletPayment("GCash", 500);
         MobileWalletPayment wallet2 = new MobileWalletPayment("PayMaya", 3000);
         PaymentMethod[] payments = {cash, wallet1, wallet2};
         double[] amounts = {1500, 6000, 2500};
@@ -22,7 +22,7 @@ public class MainApp {
             System.out.println();
         }
 
-        
+
         // TODO: Create at least one CashPayment and two MobileWalletPayment objects
         //       (with different wallet IDs and limits).
         // TODO: Store them in an array or list of type PaymentMethod.
