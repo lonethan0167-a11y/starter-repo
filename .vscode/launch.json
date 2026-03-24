@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MainApp",
+            "request": "launch",
+            "mainClass": "com.ub.csi142.app.MainApp",
+            "projectName": "src_640b6f4"
+        },
+        {
+            "type": "java",
+            "name": "Launch with Arguments Prompt",
+            "request": "launch",
+            "mainClass": "Lab2_MiniGradeManager_TEMPLATE",
+            "args": "${command:SpecifyProgramArgs}"
+        }
+    ]
+}
