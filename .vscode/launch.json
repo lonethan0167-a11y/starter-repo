@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "starter-repo_9d439f5e"
+        },
+        {
+            "type": "java",
+            "name": "Launch with Arguments Prompt",
+            "request": "launch",
+            "mainClass": "Lab2_MiniGradeManager_TEMPLATE",
+            "args": "${command:SpecifyProgramArgs}"
+        }
+    ]
+}
